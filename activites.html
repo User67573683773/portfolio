@@ -5,10 +5,39 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Activités - Eydji PACARD MELO</title>
   <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Styles spécifiques pour l'organisation par catégories */
+    .category-section {
+      margin-bottom: 60px;
+    }
+    
+    .category-title {
+      border-left: 5px solid #007bff;
+      padding-left: 15px;
+      margin-bottom: 30px;
+      color: #333;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    /* On garde ta structure de grille mais on l'adapte à chaque section */
+    .activites-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 25px;
+    }
+
+    .card-image {
+      width: 100%;
+      height: 150px;
+      object-fit: contain; /* Pour ne pas déformer tes logos */
+      background: #f9f9f9;
+      border-bottom: 1px solid #eee;
+    }
+  </style>
 </head>
 <body>
 
-  <!-- NAVBAR -->
   <nav class="navbar">
     <div class="logo">Eydji</div>
     <ul class="nav-links">
@@ -21,76 +50,115 @@
     </ul>
   </nav>
 
-  <!-- CONTENU -->
-  <section style="margin-top: 120px;" class="competences">
-    <h2>📂 Mes projets en alternance</h2>
-    <p>Voici quelques projets réalisés durant mon alternance chez Grand Bourg Habitat :</p>
-  
-    <div class="competence-grid">
-  
-      <a href="activite-deploiement-proxy.html" class="card">
-        <img src="olfeo.jpeg" alt="Illustration proxy Olfeo" class="card-image" />
-        <h3>Déploiement du proxy Olfeo</h3>
-        <p>Déploiement de l’agent Olfeo sur l’ensemble des postes de l’office.</p>
-      </a>
-  
-      <a href="activite-flotte-mobile.html" class="card">
-        <img src="xiaomi.jpg" alt="Illustration proxy Olfeo" class="card-image" />
-        <h3>Renouvellement de la flotte mobile</h3>
-        <p>Remplacement de plus de 40 téléphones défectueux par des modèles neufs.</p>
-      </a>
-  
-      <a href="activite-double-authentification.html" class="card">
-        <img src="deepnet.png" alt="Illustration proxy Olfeo" class="card-image" />
-        <h3>Mise en place de la double authentification</h3>
-        <p>Déploiement de la 2FA avec Deepnet Security et Microsoft Authenticator.</p>
-      </a>
-  
-      <a href="activite-laps.html" class="card">
-        <img src="LAPS.png" alt="Illustration proxy Olfeo" class="card-image" />
-        <h3>Déploiement de LAPS</h3>
-        <p>Mise en place de Microsoft LAPS via GPO sur tous les postes.</p>
-      </a>
-  
-      <a href="activite-migration-ad.html" class="card">
-        <img src="ad.png" alt="Illustration proxy Olfeo" class="card-image" />
-        <h3>Migration vers une nouvelle ferme AD</h3>
-        <p>Migration complète des PC, serveurs et utilisateurs vers un nouveau domaine.</p>
-      </a>
-      
+  <main style="margin-top: 120px; padding: 0 5%;" class="container">
+    <header>
+      <h1>📂 Mes projets en alternance</h1>
+    </header>
 
+    <hr style="margin: 40px 0; border: 0; border-top: 1px solid #eee;">
 
+    <section class="category-section">
+      <h2 class="category-title">🔐 Sécurité Informatique</h2>
+      <div class="activites-grid">
+        <a href="activite-deploiement-proxy.html" class="card">
+          <img src="olfeo.jpeg" alt="Olfeo" class="card-image" />
+          <h3>Déploiement du proxy Olfeo</h3>
+          <p>Déploiement de l’agent sur l’ensemble des postes.</p>
+          <span class="btn-more">En savoir plus →</span>
+        </a>
+        <a href="activite-double-authentification.html" class="card">
+          <img src="deepnet.png" alt="2FA" class="card-image" />
+          <h3>Double authentification (2FA)</h3>
+          <p>Mise en place avec Deepnet Security et Microsoft Authenticator.</p>
+          <span class="btn-more">En savoir plus →</span>
+        </a>
+        <a href="activite-laps.html" class="card">
+          <img src="LAPS.png" alt="LAPS" class="card-image" />
+          <h3>Déploiement de LAPS</h3>
+          <p>Gestion des mots de passe admin locaux via GPO.</p>
+          <span class="btn-more">En savoir plus →</span>
+        </a> 
+        <a href="activite-bitlocker.html" class="card">
+          <img src="bitlocker.jpg" alt="Sécurité BitLocker" class="card-image" />
+          <h3>Chiffrement BitLocker</h3>
+          <p>Sécurisation des données des postes de travail via le déploiement de stratégies GPO BitLocker.</p>
+          <span class="btn-more">En savoir plus →</span>
+        </a>
+        <a href="activite-keeper.html" class="card">
+          <img src="keeper.png" alt="Keeper" class="card-image" />
+          <h3>Mise en Service de l'outil Keeper</h3>
+          <p>Déploiement du gestionnaire de mots de passe pour sécuriser les accès critiques.</p>
+          <span class="btn-more">En savoir plus →</span>
+        </a>
+        <a href="activite-sauvegarde.html" class="card">
+          <img src="veeam.jpg" alt="Sauvegarde Veeam" class="card-image" />
+          <h3>Sauvegarde (Veeam)</h3>
+          <p>Mise en œuvre et suivi des plans de sauvegarde pour garantir la disponibilité des données serveurs.</p>
+          <span class="btn-more">En savoir plus →</span>
+        </a>
+    </section>
 
+    <section class="category-section">
+      <h2 class="category-title">🖥️ Systèmes & Active Directory</h2>
+      <div class="activites-grid">
+        <a href="activite-migration-ad.html" class="card">
+          <img src="ad.png" alt="Migration AD" class="card-image" />
+          <h3>Migration de ferme AD</h3>
+          <p>Migration complète des objets vers un nouveau domaine.</p>
+          <span class="btn-more">En savoir plus →</span>
+        </a>
+        <a href="activite-creation-compte.html" class="card">
+          <img src="utilisateurs.png" alt="Utilisateurs" class="card-image" />
+          <h3>Gestion des utilisateurs</h3>
+          <p>Création de comptes et gestion des droits/groupes.</p>
+          <span class="btn-more">En savoir plus →</span>
+        </a>
+        <a href="activite-docker.html" class="card">
+          <img src="docker-portainer.png" alt="Docker" class="card-image" />
+          <h3>Conteneurisation (Docker)</h3>
+          <p>Installation de services (GLPI, BenToPDF) via Portainer.</p>
+          <span class="btn-more">En savoir plus →</span>
+        </a>
+        <a href="activite-virtualisation.html" class="card">
+          <img src="virtualisation.jpg" alt="VMware Proxmox" class="card-image" />
+          <h3>Virtualisation</h3>
+          <p>Administration de machines virtuelles sous VMware ESXi (Entreprise) ainsi que Proxmox et VirtualBox (École).</p>
+          <span class="btn-more">En savoir plus →</span>
+        </a>
+      </div>
+    </section>
 
+    <section class="category-section">
+      <h2 class="category-title">⚙️ Infrastructure & Support</h2>
+      <div class="activites-grid">
+        <a href="activite-flotte-mobile.html" class="card">
+          <img src="xiaomi.jpg" alt="Flotte mobile" class="card-image" />
+          <h3>Renouvellement flotte mobile</h3>
+          <p>Déploiement de 40 nouveaux terminaux mobiles.</p>
+          <span class="btn-more">En savoir plus →</span>
+        </a>
+        <a href="activite-renouvellement-copieur.html" class="card">
+          <img src="copieur.jpg" alt="Copieurs" class="card-image" />
+          <h3>Renouvellement des copieurs</h3>
+          <p>Remplacement des MFA sur l'ensemble des sites.</p>
+          <span class="btn-more">En savoir plus →</span>
+        </a>
+        <a href="activite-support-utilisateur.html" class="card">
+          <img src="support.png" alt="Support" class="card-image" />
+          <h3>Support utilisateur</h3>
+          <p>Assistance technique et dépannage quotidien (Niveau 1 & 2).</p>
+          <span class="btn-more">En savoir plus →</span>
+        </a>
+        <a href="activite-formation.html" class="card">
+          <img src="formation.jpg" alt="Documentation et Formation" class="card-image" />
+          <h3>Formation & Quiz</h3>
+          <p>Création de supports de formation, documentation technique et mise en place de quiz de validation pour les utilisateurs.</p>
+          <span class="btn-more">En savoir plus →</span>
+        </a>  
+      </div>
+    </section>
 
-      <a href="activite-renouvellement-copieur.html" class="card">
-        <img src="copieur.jpg" alt="Renouvellement copieur" class="card-image" />
-        <h3>Renouvellement des copieurs</h3>
-        <p>Remplacement des imprimantes multi-fonctions sur l’ensemble des sites de l’office.</p>
-      </a>
-      
-      <a href="activite-creation-compte.html" class="card">
-        <img src="utilisateurs.png" alt="Création de comptes" class="card-image" />
-        <h3>Création de comptes Active Directory</h3>
-        <p>Création et configuration de comptes utilisateurs AD avec affectation des droits et groupes.</p>
-      </a>
-      
-      <a href="activite-support-utilisateur.html" class="card">
-        <img src="support.png" alt="Support utilisateur" class="card-image" />
-        <h3>Support aux utilisateurs</h3>
-        <p>Assistance quotidienne : dépannage poste, mail, réseau, imprimantes et logiciels métiers.</p>
-      </a>
-      
-      <a href="activite-docker.html" class="card">
-        <img src="docker-portainer.png" alt="Illustration Docker et Portainer" class="card-image" />
-        <h3>Conteneurisation avec Docker & Portainer</h3>
-        <p>Installation et gestion de services (GLPI, BenToPDF) via des conteneurs Docker et l'interface Portainer.</p>
-      </a>
-
-    </div>
-  </section>
+  </main>
 
 </body>
 </html>
-
-

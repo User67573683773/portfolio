@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chiffrement BitLocker - Eydji</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">Eydji</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="parcours.html">Parcours</a></li>
+      <li><a href="entreprise.html">Entreprise</a></li>
+      <li><a href="activites.html">Activités</a></li>
+      <li><a href="veille-technologique.html">Veille Technologique</a></li>
+      <li><a href="annexe.html">Annexe</a></li>
+    </ul>
+  </nav>
+
+  <header class="activity-header">
+    <div class="header-overlay">
+      <span class="badge">SÉCURITÉ DES DONNÉES</span>
+      <h1>Chiffrement de disque BitLocker</h1>
+      <p>Protection des données au repos et sécurisation des terminaux nomades</p>
+    </div>
+  </header>
+
+  <main class="container-activity">
+    
+    <section class="context-full" style="margin-bottom: 40px; display: flex; justify-content: center; padding: 0 10px;">
+      
+        <div class="image-card" style="background: #fff; padding: 30px; border-radius: 20px; box-shadow: 0 15px 35px rgba(0,0,0,0.1); max-width: 900px; width: 100%;">
+          
+          <div class="text-block" style="margin-bottom: 25px;">
+            <h2 style="margin-top: 0;"><span class="icon-circle">🛡️</span> Contexte de l'activité</h2>
+            <p>Pour protéger les données sensibles contre le vol ou la perte de matériel, j'ai déployé <strong>Microsoft BitLocker</strong> sur le parc informatique.</p>
+            <p>Cette sécurité impose une authentification "pré-boot" : le disque reste totalement chiffré et illisible tant que l'utilisateur n'a pas saisi son code PIN au démarrage.</p>
+          </div>
+  
+          <img src="image_231276.png" alt="Interface BitLocker" style="width: 100%; height: auto; border-radius: 12px; display: block;" />
+          
+        </div>
+      </section>
+
+    <section class="content-section">
+      <div class="text-block">
+        <h2><span class="icon-circle">⚙️</span> Missions réalisées</h2>
+        <ul class="modern-list">
+          <li><strong>Déploiement GPO :</strong> Automatisation de l'activation sur les postes du domaine.</li>
+          <li><strong>Gestion des clés :</strong> Sauvegarde automatique des clés de récupération dans l'Active Directory.</li>
+          <li><strong>Conformité :</strong> Vérification de l'état du chiffrement via la console de management.</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="skills-section">
+      <h3>Compétences validées</h3>
+      <div class="bubbles-container">
+        <span class="skill-bubble">Gérer le patrimoine informatique</span>
+        <span class="skill-bubble">Protéger les données de l'organisation</span>
+        <span class="skill-bubble">Travailler en mode projet</span>
+      </div>
+    </div>
+
+    <div class="back-nav">
+        <a href="activites.html" class="btn-back">← Retour aux activités</a>
+    </div>
+
+  </main>
+
+  <style>
+    .context-full {
+      margin-bottom: 40px;
+    }
+    .image-showcase {
+      margin-top: 30px;
+      text-align: center;
+      width: 100%;
+    }
+    .img-fluid-focus {
+      max-width: 100%;
+      height: auto; /* Empêche l'image d'être écrasée ou coupée */
+      border-radius: 10px;
+      box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+      display: block;
+      margin: 0 auto;
+    }
+    .container-activity {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+  </style>
+</body>
+</html>

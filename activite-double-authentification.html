@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Double authentification - Eydji</title>
+  <title>Double Authentification (2FA) - Eydji</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -13,21 +13,59 @@
       <li><a href="index.html">Accueil</a></li>
       <li><a href="parcours.html">Parcours</a></li>
       <li><a href="entreprise.html">Entreprise</a></li>
-      <li><a href="Activités.html">Activités</a></li>
+      <li><a href="activites.html">Activités</a></li>
       <li><a href="veille-technologique.html">Veille Technologique</a></li>
       <li><a href="annexe.html">Annexe</a></li>
     </ul>
   </nav>
 
-  <section style="margin-top: 120px; padding: 60px;">
-    <h2>🔐 Mise en place de la double authentification</h2>
-    <img src="deepnet.png" alt="Double Authentification" class="detail-image" />
-    <p>Pour renforcer la sécurité, une double authentification a été déployée via Deepnet et Microsoft Authenticator, pour les utilisateurs se connectant au réseau de l’Office en télétravail.</p>
-    <ul>
-      <li>Utilisation de <strong>Deepnet Security</strong> & Microsoft Authenticator</li>
-      <li>Configuration côté serveur et utilisateurs</li>
-      
-    </ul>
-  </section>
+  <header class="activity-header" style="background: linear-gradient(rgba(30, 42, 56, 0.8), rgba(30, 42, 56, 0.8));">
+    <div class="header-overlay">
+      <span class="badge">SÉCURITÉ DES ACCÈS</span>
+      <h1>Double authentification (2FA)</h1>
+      <p>Sécurisation des connexions distantes via Deepnet Security et Microsoft Authenticator</p>
+    </div>
+  </header>
+
+  <main class="container-activity">
+    
+    <div class="content-section">
+      <div class="text-block">
+        <h2><span class="icon-circle">🔐</span> Contexte de l'activité</h2>
+        <p>Afin de renforcer la sécurité des accès au réseau de l’Office, notamment pour le personnel en <strong>télétravail</strong>, j’ai participé à la mise en place d'une solution d'authentification multi-facteurs (MFA).</p>
+        <p>Cette mesure est indispensable pour protéger l'organisation contre le vol d'identifiants, en ajoutant une couche de validation supplémentaire sur smartphone via <strong>Microsoft Authenticator</strong>.</p>
+      </div>
+      <div class="image-block">
+        <img src="deepnet.png" alt="Deepnet Security" />
+      </div>
+    </div>
+
+    <div class="content-section reversed">
+      <div class="text-block">
+        <h2><span class="icon-circle">⚙️</span> Missions réalisées</h2>
+        <ul class="modern-list">
+          <li><strong>Configuration Serveur :</strong> Paramétrage de la solution Deepnet Security pour la liaison avec l'AD.</li>
+          <li><strong>Enrôlement :</strong> Accompagnement des utilisateurs dans l'installation de Microsoft Authenticator.</li>
+          <li><strong>Tests de connexion :</strong> Validation du bon fonctionnement du jeton (Token) lors des tentatives de connexion VPN.</li>
+          <li><strong>Support :</strong> Gestion des incidents liés à la perte ou au changement de terminal mobile.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="skills-section">
+      <h3>Compétences du référentiel validées</h3>
+      <div class="bubbles-container">
+        <span class="skill-bubble">Gérer le patrimoine informatique</span>
+        <span class="skill-bubble">Répondre aux incidents et aux demandes d'assistance</span>
+        <span class="skill-bubble">Mettre à disposition des utilisateurs un service informatique</span>
+        <span class="skill-bubble">Travailler en mode projet</span>
+      </div>
+    </div>
+
+    <div class="back-nav">
+        <a href="activites.html" class="btn-back">← Retour aux activités</a>
+    </div>
+
+  </main>
 </body>
 </html>
