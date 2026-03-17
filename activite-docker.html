@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Docker - Eydji PACARD MELO</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">Eydji</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="parcours.html">Parcours</a></li>
+      <li><a href="entreprise.html">Entreprise</a></li>
+      <li><a href="activites.html">Activités</a></li>
+      <li><a href="veille-technologique.html">Veille Technologique</a></li>
+    </ul>
+  </nav>
+
+  <section style="margin-top: 120px;" class="contenu-detail">
+    
+    <header style="text-align: center; margin-bottom: 40px;">
+      <h1>Mise en place d'une infrastructure conteneurisée</h1>
+      <img src="docker-portainer.png" alt="Docker et Portainer" class="header-image-full" style="margin-top: 20px;" />
+    </header>
+
+    <article class="projet-section">
+      <h2>🌍 Contexte</h2>
+      <p>
+        L'objectif était de centraliser et de simplifier la gestion des services serveurs. 
+        Au lieu d'installer chaque application directement sur l'OS, j'ai choisi <strong>Docker</strong> 
+        pour isoler les services et <strong>Portainer</strong> pour piloter le tout via une interface web.
+      </p>
+    </article>
+
+    <hr>
+
+    <article class="projet-section">
+      <h2>🛠️ Déploiement de GLPI</h2>
+      <p>
+        J'ai déployé <strong>GLPI</strong> (Gestionnaire Libre de Parc Informatique) au sein de l'infrastructure Docker. 
+        Ce service permet d'assurer un inventaire et un suivi précis de l'ensemble du parc informatique de manière centralisée.
+      </p>
+    </article>
+
+    <hr>
+
+    <article class="projet-section">
+      <h2>📄 Installation de BenToPDF</h2>
+      <p>
+        Pour répondre au besoin de conversion de documents, j'ai intégré <strong>BenToPDF</strong>. 
+        Ce service tourne dans son propre conteneur, ce qui garantit une exécution isolée et performante pour la génération de documents PDF.
+      </p>
+    </article>
+
+    <div style="text-align: center; margin-top: 50px; padding-bottom: 50px;">
+      <a href="activites.html" class="btn-retour">← Retour aux activités</a>
+    </div>
+
+  </section>
+
+</body>
+</html>
