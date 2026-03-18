@@ -13,21 +13,71 @@
       <li><a href="index.html">Accueil</a></li>
       <li><a href="parcours.html">Parcours</a></li>
       <li><a href="entreprise.html">Entreprise</a></li>
-      <li><a href="Activités.html">Activités</a></li>
+      <li><a href="activites.html">Activités</a></li>
       <li><a href="veille-technologique.html">Veille Technologique</a></li>
       <li><a href="annexe.html">Annexe</a></li>
     </ul>
   </nav>
 
-  <section style="margin-top: 120px; padding: 60px;">
-    <h2>🗝️ Déploiement de Microsoft LAPS</h2>
-    <img src="LAPS.png" alt="LAPS" class="detail-image" />
-    <p>Déploiement de LAPS (Local Admin Password Solution) pour sécuriser les mots de passe locaux :</p>
-    <ul>
-      <li>Installation de LAPS sur tous les postes</li>
-      <li>Mise en place des GPO associées</li>
-      <li>Test des récupérations depuis AD</li>
-    </ul>
-  </section>
+  <header class="activity-header">
+    <div class="header-overlay">
+      <span class="badge">SÉCURITÉ SYSTÈME</span>
+      <h1>Déploiement de Microsoft LAPS</h1>
+      <p>Gestion sécurisée et automatisée des mots de passe administrateurs locaux</p>
+    </div>
+  </header>
+
+  <main class="container-activity" style="padding: 40px 5%;">
+    
+    <section class="card-white-container" style="display: flex; justify-content: center; margin-bottom: 40px;">
+      
+      <div class="main-card" style="background: #fff; padding: 40px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); max-width: 1000px; width: 100%;">
+        
+        <div class="text-block" style="margin-bottom: 30px;">
+          <h2 style="font-size: 2rem; color: #1e2a38; display: flex; align-items: center; gap: 15px;">
+            <span class="icon-circle" style="background: #f0f4f8; padding: 10px; border-radius: 50%; display: inline-flex;">🗝️</span> 
+            Contexte de l'activité
+          </h2>
+          <p style="font-size: 1.1rem; line-height: 1.6; color: #444;">
+            Afin de renforcer la sécurité des postes de travail, j'ai mis en place la solution <strong>Microsoft LAPS</strong> (Local Administrator Password Solution). 
+          </p>
+          <p style="font-size: 1.1rem; line-height: 1.6; color: #444;">
+            Cette mesure est indispensable pour éviter que tous les postes partagent le même mot de passe administrateur local, limitant ainsi les risques de propagation en cas de compromission d'un compte.
+          </p>
+        </div>
+
+        <div style="text-align: center;">
+          <img src="LAPS.png" alt="Interface Microsoft LAPS" style="width: 100%; height: auto; border-radius: 12px; display: block;" />
+        </div>
+        
+      </div>
+    </section>
+
+    <section class="content-section" style="margin-top: 50px;">
+      <div class="text-block">
+        <h2><span class="icon-circle">⚙️</span> Réalisations techniques</h2>
+        <ul class="modern-list">
+          <li><strong>Installation :</strong> Déploiement du client LAPS sur l'ensemble des postes via MSI.</li>
+          <li><strong>Configuration AD :</strong> Extension du schéma Active Directory pour stocker les mots de passe.</li>
+          <li><strong>GPO :</strong> Création de stratégies pour définir la complexité et la rotation des mots de passe.</li>
+          <li><strong>Audit :</strong> Test de récupération des mots de passe via la console "Active Directory Users and Computers".</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="skills-section">
+      <h3>Compétences validées</h3>
+      <div class="bubbles-container">
+        <span class="skill-bubble">Gérer le patrimoine informatique</span>
+        <span class="skill-bubble">Protéger les données de l'organisation</span>
+        <span class="skill-bubble">Répondre aux incidents</span>
+      </div>
+    </div>
+
+    <div class="back-nav" style="text-align: center; margin-top: 50px;">
+        <a href="activites.html" class="btn-back" style="text-decoration: none; font-weight: bold; color: #007bff;">← Retour aux activités</a>
+    </div>
+
+  </main>
 </body>
 </html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sauvegardes Veeam - Eydji</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">Eydji</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="parcours.html">Parcours</a></li>
+      <li><a href="entreprise.html">Entreprise</a></li>
+      <li><a href="activites.html">Activités</a></li>
+      <li><a href="veille-technologique.html">Veille Technologique</a></li>
+      <li><a href="annexe.html">Annexe</a></li>
+    </ul>
+  </nav>
+
+  <header class="activity-header">
+    <div class="header-overlay">
+      <span class="badge">DISPONIBILITÉ & CRITICITÉ</span>
+      <h1>Sauvegarde de l'infrastructure avec Veeam</h1>
+      <p>Mise en œuvre d'une stratégie de protection globale des données et serveurs</p>
+    </div>
+  </header>
+
+  <main class="container-activity" style="padding: 40px 5%;">
+    
+    <section style="display: flex; justify-content: center; margin-bottom: 40px;">
+      <div style="background: #fff; padding: 40px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); max-width: 1000px; width: 100%;">
+        <div class="text-block" style="margin-bottom: 30px;">
+          <h2 style="font-size: 1.8rem; color: #1e2a38; display: flex; align-items: center; gap: 15px;">
+            <span style="background: #f0f4f8; padding: 10px; border-radius: 50%; display: inline-flex;">💾</span> 
+            Politique de Sauvegarde
+          </h2>
+          <p style="font-size: 1.1rem; line-height: 1.6; color: #444;">
+            Pour garantir la continuité de service, j'utilise <strong>Veeam Backup & Replication</strong> pour protéger l'ensemble de l'infrastructure virtuelle. 
+          </p>
+          <p style="font-size: 1.1rem; line-height: 1.6; color: #444;">
+            Les sauvegardes sont organisées par <strong>"Jobs"</strong> selon la criticité des serveurs : certains bénéficient de sauvegardes <strong>bi-quotidiennes</strong>, d'autres <strong>quotidiennes</strong>, tandis que les données moins sensibles sont sauvegardées de façon <strong>hebdomadaire</strong>.
+          </p>
+        </div>
+        <div style="text-align: center;">
+          <img src="veeam.jpg" alt="Console Veeam Backup Jobs" style="width: 100%; height: auto; border-radius: 12px; display: block;" />
+        </div>
+      </div>
+    </section>
+
+    <section style="display: flex; justify-content: center; margin-bottom: 40px;">
+      <div style="background: #fff; padding: 40px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); max-width: 1000px; width: 100%;">
+        <div class="text-block" style="margin-bottom: 30px;">
+          <h2 style="font-size: 1.8rem; color: #1e2a38; display: flex; align-items: center; gap: 15px;">
+            <span style="background: #f0f4f8; padding: 10px; border-radius: 50%; display: inline-flex;">🏢</span> 
+            Multiplication des supports (Règle 3-2-1)
+          </h2>
+          <p style="font-size: 1.1rem; line-height: 1.6; color: #444;">
+            Afin de parer à tout incident majeur (incendie, ransomware), les sauvegardes sont répliquées sur plusieurs types de supports et sites :
+          </p>
+          <ul style="font-size: 1.1rem; color: #444; line-height: 1.8;">
+            <li><strong>Disques locaux et NAS :</strong> Pour une restauration rapide en cas d'erreur humaine.</li>
+            <li><strong>Bandes (Tapes) :</strong> Archivage physique sécurisé à long terme.</li>
+            <li><strong>Cloud / Prestataire extérieur :</strong> Externalisation hors site pour une sécurité maximale.</li>
+          </ul>
+        </div>  
+      </div>
+    </section>
+
+    <section class="content-section" style="margin-top: 50px;">
+      <div class="text-block">
+        <h2><span class="icon-circle">⚙️</span> Tâches administratives</h2>
+        <ul class="modern-list">
+          <li><strong>Monitoring :</strong> Vérification quotidienne du succès des différents jobs de sauvegarde.</li>
+          <li><strong>Maintenance :</strong> Gestion des pools de stockage sur NAS et rotation des bandes.</li>
+          <li><strong>Tests de restauration :</strong> Vérification périodique de l'intégrité des données sauvegardées.</li>
+          <li><strong>Configuration :</strong> Paramétrage des jobs selon les besoins d'évolution de l'infrastructure.</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="skills-section">
+      <h3>Compétences validées</h3>
+      <div class="bubbles-container">
+        <span class="skill-bubble">Gérer le patrimoine informatique</span>
+        <span class="skill-bubble">Assurer la continuité de service</span>
+        <span class="skill-bubble">Répondre aux incidents</span>
+      </div>
+    </div>
+
+    <div class="back-nav" style="text-align: left; margin-top: 50px;">
+        <a href="activites.html" class="btn-back" style="text-decoration: none; font-weight: bold; color: #007bff;">← Retour aux activités</a>
+    </div>
+
+  </main>
+</body>
+</html>
