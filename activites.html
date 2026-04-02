@@ -9,6 +9,7 @@
     /* Styles spécifiques pour l'organisation par catégories */
     .category-section {
       margin-bottom: 60px;
+      transition: all 0.4s ease; /* Animation fluide lors du filtrage */
     }
     
     .category-title {
@@ -20,7 +21,6 @@
       letter-spacing: 1px;
     }
 
-    /* On garde ta structure de grille mais on l'adapte à chaque section */
     .activites-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
@@ -30,9 +30,45 @@
     .card-image {
       width: 100%;
       height: 150px;
-      object-fit: contain; /* Pour ne pas déformer tes logos */
+      object-fit: contain;
       background: #f9f9f9;
       border-bottom: 1px solid #eee;
+    }
+
+    /* --- STYLES DES BOUTONS DE FILTRAGE --- */
+    .filter-container {
+      display: flex;
+      justify-content: left;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 30px 0 50px 0;
+    }
+
+    .filter-btn {
+      padding: 10px 25px;
+      border: none;
+      background-color: #eef1f4;
+      color: #1e2a38;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 500;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .filter-btn:hover {
+      background-color: #cbd6e2;
+    }
+
+    .filter-btn.active {
+      background-color: #007bff;
+      color: white;
+      box-shadow: 0 4px 12px rgba(0, 123, 255, 0.3);
+    }
+
+    /* Classe pour masquer les sections */
+    .hidden {
+      display: none !important;
     }
   </style>
 </head>
@@ -51,13 +87,20 @@
   </nav>
 
   <main style="margin-top: 120px; padding: 0 5%;" class="container">
-    <header>
+    <header style="text-align: left;">
       <h1>📂 Mes projets en alternance</h1>
+      
+      <div class="filter-container">
+        <button class="filter-btn active" onclick="filterSelection('all')">Tout voir</button>
+        <button class="filter-btn" onclick="filterSelection('securite')">🔐 Sécurité</button>
+        <button class="filter-btn" onclick="filterSelection('systemes')">🖥️ Systèmes & AD</button>
+        <button class="filter-btn" onclick="filterSelection('infra')">⚙️ Infrastructure</button>
+      </div>
     </header>
 
-    <hr style="margin: 40px 0; border: 0; border-top: 1px solid #eee;">
+    <hr style="margin: 20px 0 40px 0; border: 0; border-top: 1px solid #eee;">
 
-    <section class="category-section">
+    <section class="category-section filter-item securite">
       <h2 class="category-title">🔐 Sécurité Informatique</h2>
       <div class="activites-grid">
         <a href="activite-deploiement-proxy.html" class="card">
@@ -96,9 +139,10 @@
           <p>Mise en œuvre et suivi des plans de sauvegarde pour garantir la disponibilité des données serveurs.</p>
           <span class="btn-more">En savoir plus →</span>
         </a>
+      </div>
     </section>
 
-    <section class="category-section">
+    <section class="category-section filter-item systemes">
       <h2 class="category-title">🖥️ Systèmes & Active Directory</h2>
       <div class="activites-grid">
         <a href="activite-migration-ad.html" class="card">
@@ -128,7 +172,7 @@
       </div>
     </section>
 
-    <section class="category-section">
+    <section class="category-section filter-item infra">
       <h2 class="category-title">⚙️ Infrastructure & Support</h2>
       <div class="activites-grid">
         <a href="activite-flotte-mobile.html" class="card">
@@ -159,6 +203,35 @@
     </section>
 
   </main>
+
+  <script>
+    function filterSelection(category) {
+      const sections = document.querySelectorAll('.filter-item');
+      const buttons = document.querySelectorAll('.filter-btn');
+
+      // Mettre à jour l'état actif des boutons
+      buttons.forEach(btn => {
+        btn.classList.remove('active');
+        // On vérifie si le texte ou l'argument correspond pour activer le bon bouton
+        if (btn.getAttribute('onclick').includes(category)) {
+          btn.classList.add('active');
+        }
+      });
+
+      // Afficher ou masquer les sections
+      sections.forEach(section => {
+        if (category === 'all') {
+          section.classList.remove('hidden');
+        } else {
+          if (section.classList.contains(category)) {
+            section.classList.remove('hidden');
+          } else {
+            section.classList.add('hidden');
+          }
+        }
+      });
+    }
+  </script>
 
 </body>
 </html>
